@@ -26,8 +26,5 @@ int main() {
             assert(r.x + r.width <= result.cols && r.y + r.height <= result.rows-dashboard::footerHeight);
         }
     }
-    cv::Mat sample = testFrames[3].clone();
-    cv::putText(sample, "CAMERA PREVIEW", cv::Point(200, 350), cv::FONT_HERSHEY_SIMPLEX, 2, cv::Scalar(255,255,255), 3);
-    if (!cv::imwrite("work/dashboard_preview.png", renderDashboard(sample, s))) return 1;
-    std::cout << "Dashboard layout passed; preview written to work/dashboard_preview.png\n";
+    std::cout << "Dashboard layout passed for four frame sizes\n";
 }
